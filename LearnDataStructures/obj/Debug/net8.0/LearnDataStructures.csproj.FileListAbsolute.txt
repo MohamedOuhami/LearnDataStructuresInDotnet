@@ -1,0 +1,14 @@
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\bin\Debug\net8.0\LearnDataStructures.exe
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\bin\Debug\net8.0\LearnDataStructures.deps.json
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\bin\Debug\net8.0\LearnDataStructures.runtimeconfig.json
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\bin\Debug\net8.0\LearnDataStructures.dll
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\bin\Debug\net8.0\LearnDataStructures.pdb
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\obj\Debug\net8.0\LearnDataStructures.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\obj\Debug\net8.0\LearnDataStructures.AssemblyInfoInputs.cache
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\obj\Debug\net8.0\LearnDataStructures.AssemblyInfo.cs
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\obj\Debug\net8.0\LearnDataStructures.csproj.CoreCompileInputs.cache
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\obj\Debug\net8.0\LearnDataStructures.dll
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\obj\Debug\net8.0\refint\LearnDataStructures.dll
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\obj\Debug\net8.0\LearnDataStructures.pdb
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\obj\Debug\net8.0\LearnDataStructures.genruntimeconfig.cache
+C:\Users\user.DESKTOP-JR3U2DM\Documents\Learning\LearnDataStructures\LearnDataStructures\obj\Debug\net8.0\ref\LearnDataStructures.dll
